@@ -1,0 +1,13 @@
+/* TEAM */
+Andrés Roberto Gardea Jiménez — Fotógrafo y Diseñador Gráfico
+Chihuahua, México
+
+/* SITE */
+Andrés Gardea Fotografía — Portafolio y servicios de fotografía profesional en Chihuahua
+https://andresgardea.com/
+
+/* TECHNOLOGY */
+HTML5, CSS3, JavaScript (GSAP, Locomotive Scroll)
+Schema.org (ProfessionalService)
+Google Analytics (gtag.js G-1E7GRQYME6)
+Favicon: Media/Favicon.ico, Media/Favicon.svg, Media/Favicon.png

@@ -1,0 +1,40 @@
+# Andrés Gardea Fotografía
+
+Andrés Gardea es un fotógrafo y diseñador gráfico profesional con base en la ciudad de Chihuahua, México.
+Se especializa en fotografía de producto, fotografía publicitaria y fotografía gastronómica para marcas,
+negocios y emprendimientos locales. También ofrece servicios de diseño gráfico para identidad visual,
+material impreso y digital.
+
+## Ubicación y área de servicio
+- Ciudad: Chihuahua, México
+- Código postal: 31203
+- Área servida: Chihuahua y zona metropolitana
+- Tipo de negocio: Local Service / Fotografía profesional (ProfessionalService)
+
+## Servicios principales
+- Fotografía de producto para e-commerce, catálogos y materiales de venta
+- Fotografía publicitaria para campañas, redes sociales y comunicación de marca
+- Fotografía gastronómica para restaurantes, menús y promoción culinaria
+- Diseño gráfico para identidad visual y material impreso/digital
+
+## URLs principales
+- Página principal: https://andresgardea.com/
+- Fotografía Gastronómica: https://andresgardea.com/Gastronomica/gastronomica.html
+- Fotografía de Producto: https://andresgardea.com/Producto/producto.html
+- Diseño Gráfico: https://andresgardea.com/Design/design.html
+- Página 403: https://andresgardea.com/403.html
+- Página 404: https://andresgardea.com/404.html
+- Página 500: https://andresgardea.com/500.html
+
+## Redes sociales
+- Instagram: https://www.instagram.com/andres.gardea/
+
+## Contacto
+- Teléfono: +52 614 597 2278
+- Mensaje directo (Instagram): https://www.instagram.com/direct/t/108925463862313?hl=es-la
+
+## Archivos disponibles para agentes
+- ai-catalog.json: https://andresgardea.com/ai-catalog.json
+- humans.txt: https://andresgardea.com/humans.txt
+- sitemap.xml: https://andresgardea.com/sitemap.xml
+- robots.txt: https://andresgardea.com/robots.txt

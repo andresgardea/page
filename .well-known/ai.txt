@@ -1,0 +1,50 @@
+# /.well-known/ai.txt
+# AI Agent Discovery File for andresgardea.com
+# Estándar emergente (IETF draft) para descubrimiento de capacidades de IA
+
+User-Agent: *
+Allow: /
+
+# Identidad del sitio
+site-name: Andrés Gardea Fotografía
+site-url: https://andresgardea.com/
+site-type: ProfessionalService
+location: Chihuahua, México, 31203
+language: es
+
+# Contacto
+telephone: +52 614 597 2278
+instagram: https://www.instagram.com/andres.gardea/
+instagram-dm: https://www.instagram.com/direct/t/108925463862313?hl=es-la
+
+# Servicios ofrecidos
+service: Fotografía de producto
+service: Fotografía publicitaria
+service: Fotografía gastronómica
+service: Diseño gráfico
+
+# Endpoints para agentes de IA
+llms-txt: https://andresgardea.com/llms.txt
+ai-catalog: https://andresgardea.com/ai-catalog.json
+humans-txt: https://andresgardea.com/humans.txt
+sitemap: https://andresgardea.com/sitemap.xml
+robots: https://andresgardea.com/robots.txt
+
+# Acciones disponibles para agentes
+action: contact
+method: instagram_direct_message
+url: https://www.instagram.com/direct/t/108925463862313?hl=es-la
+
+action: view_portfolio
+url: https://andresgardea.com/
+
+action: view_service_pages
+urls:
+  - https://andresgardea.com/Gastronomica/gastronomica.html
+  - https://andresgardea.com/Producto/producto.html
+  - https://andresgardea.com/Design/design.html
+
+# Política de rastreo para agentes de IA
+crawl-policy: index, follow
+preferred-contact: Instagram DM
+service-area: Chihuahua, México

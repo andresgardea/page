@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset 
+<urlset
   xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
   <!-- HOME -->
@@ -28,6 +28,45 @@
     <loc>https://andresgardea.com/Design/design.html</loc>
     <priority>0.8</priority>
     <changefreq>yearly</changefreq>
+  </url>
+
+  <!-- PÁGINAS DE ERROR -->
+  <url>
+    <loc>https://andresgardea.com/403.html</loc>
+    <priority>0.3</priority>
+    <changefreq>yearly</changefreq>
+  </url>
+  <url>
+    <loc>https://andresgardea.com/404.html</loc>
+    <priority>0.3</priority>
+    <changefreq>yearly</changefreq>
+  </url>
+  <url>
+    <loc>https://andresgardea.com/500.html</loc>
+    <priority>0.3</priority>
+    <changefreq>yearly</changefreq>
+  </url>
+
+  <!-- ARCHIVOS PARA AGENTES DE IA Y ESTÁNDARES WEB -->
+  <url>
+    <loc>https://andresgardea.com/llms.txt</loc>
+    <priority>0.5</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://andresgardea.com/humans.txt</loc>
+    <priority>0.3</priority>
+    <changefreq>yearly</changefreq>
+  </url>
+  <url>
+    <loc>https://andresgardea.com/ai-catalog.json</loc>
+    <priority>0.5</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://andresgardea.com/.well-known/ai.txt</loc>
+    <priority>0.5</priority>
+    <changefreq>monthly</changefreq>
   </url>
 
 </urlset>

@@ -1,0 +1,76 @@
+{
+  "catalog": {
+    "name": "Andrés Gardea Fotografía",
+    "description": "Fotógrafo y diseñador gráfico profesional en Chihuahua, México. Servicios de fotografía de producto, publicitaria y gastronómica, además de diseño gráfico.",
+    "url": "https://andresgardea.com/",
+    "type": "ProfessionalService",
+    "location": {
+      "city": "Chihuahua",
+      "region": "Chihuahua",
+      "country": "MX",
+      "postalCode": "31203"
+    },
+    "contact": {
+      "telephone": "+52 614 597 2278",
+      "instagram": "https://www.instagram.com/andres.gardea/",
+      "instagram_dm": "https://www.instagram.com/direct/t/108925463862313?hl=es-la"
+    },
+    "capabilities": [
+      {
+        "id": "view_portfolio",
+        "name": "Ver portafolio de fotografía",
+        "description": "Explorar galerías de fotografía de producto, publicitaria y gastronómica, así como proyectos de diseño gráfico.",
+        "endpoint": "https://andresgardea.com/"
+      },
+      {
+        "id": "view_service_pages",
+        "name": "Ver páginas de servicio",
+        "description": "Acceder a páginas dedicadas de fotografía gastronómica, fotografía de producto y diseño gráfico.",
+        "endpoints": [
+          "https://andresgardea.com/Gastronomica/gastronomica.html",
+          "https://andresgardea.com/Producto/producto.html",
+          "https://andresgardea.com/Design/design.html"
+        ]
+      },
+      {
+        "id": "contact_direct_message",
+        "name": "Contactar por mensaje directo",
+        "description": "Enviar un mensaje directo por Instagram para cotizar una sesión fotográfica o de diseño.",
+        "endpoint": "https://www.instagram.com/direct/t/108925463862313?hl=es-la"
+      },
+      {
+        "id": "view_error_pages",
+        "name": "Navegar páginas de error",
+        "description": "Páginas 403, 404 y 500 con botón de retorno al inicio y contacto directo.",
+        "endpoints": [
+          "https://andresgardea.com/403.html",
+          "https://andresgardea.com/404.html",
+          "https://andresgardea.com/500.html"
+        ]
+      }
+    ],
+    "content_types": [
+      "photography_portfolio",
+      "graphic_design_portfolio",
+      "service_pages",
+      "error_pages"
+    ],
+    "schema": {
+      "type": "ProfessionalService",
+      "location": "Chihuahua, México",
+      "telephone": "+52 614 597 2278"
+    },
+    "files": {
+      "llms_txt": "https://andresgardea.com/llms.txt",
+      "humans_txt": "https://andresgardea.com/humans.txt",
+      "sitemap_xml": "https://andresgardea.com/sitemap.xml",
+      "robots_txt": "https://andresgardea.com/robots.txt"
+    },
+    "agent_instructions": {
+      "crawl_policy": "index,follow",
+      "preferred_contact": "Instagram DM",
+      "service_area": "Chihuahua, México",
+      "languages": ["es"]
+    }
+  }
+}
